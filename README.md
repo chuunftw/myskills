@@ -1,29 +1,27 @@
-# My Skills
+# My Codex skills
 
-My Codex skills and a short list of third-party skills for use across computers.
-
-## My skills
-
-Personal skills will be listed here as they're published.
-
-## Third-party skills
-
-| Skill | Source | What it does |
+| Skill | Source | Installed version or matching revision |
 | --- | --- | --- |
-| `karpathy-guidelines` | [Multica](https://github.com/multica-ai/andrej-karpathy-skills) | Coding guidelines based on Andrej Karpathy's observations |
-| `code-review-and-quality` | [Addy Osmani](https://github.com/addyosmani/agent-skills) | A checklist for reviewing code before merging |
+| `gpt-council` | This repo | [Local](skills/gpt-council/SKILL.md) |
+| `clean-user-facing-text` | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | [8320bad2](https://github.com/guillaumemeyer/watermarks-remover/tree/8320bad225839afca084be0673464ff345dc3f3a/skills/clean-user-facing-text) |
+| `humanizer` | [blader/humanizer](https://github.com/blader/humanizer) | 4.0.0 · [a32f2440](https://github.com/blader/humanizer/tree/a32f24407364c74c812b43c15926d638bee1e072) |
+| `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | [b716f9dc](https://github.com/vercel-labs/skills/tree/b716f9dc2ba36b6aa8f0080615e5a3a6caeac63b/skills/find-skills) |
+| `literature-review` | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 1.11 · [157fc7be](https://github.com/K-Dense-AI/scientific-agent-skills/tree/157fc7be3a4b6784821be0b58fa19d69b26990e0/skills/literature-review) |
+| `unslop` | [heydamir/unslop](https://github.com/heydamir/unslop) | [896748a3](https://github.com/heydamir/unslop/tree/896748a3220f50b16070b065941d9abba9e9b4f3/skills/unslop) |
+| `karpathy-guidelines` | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | — |
+| `code-review-and-quality` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | — |
 
 ## Install
 
-With Node.js installed, run the command for the skill you want on each computer.
+With Node.js installed, run the line for the skill you want. Each command installs the latest version globally for Codex.
 
 ```sh
+npx skills add chuunftw/myskills --skill gpt-council -a codex -g
+npx skills add guillaumemeyer/watermarks-remover --skill clean-user-facing-text -a codex -g
+npx skills add blader/humanizer --skill humanizer -a codex -g
+npx skills add vercel-labs/skills --skill find-skills -a codex -g
+npx skills add K-Dense-AI/scientific-agent-skills --skill literature-review -a codex -g
+npx skills add heydamir/unslop --skill unslop -a codex -g
 npx skills add multica-ai/andrej-karpathy-skills --skill karpathy-guidelines -a codex -g
 npx skills add addyosmani/agent-skills --skill code-review-and-quality -a codex -g
-```
-
-To install a personal skill listed above, replace `SKILL_NAME` with its name.
-
-```sh
-npx skills add chuunftw/myskills --skill SKILL_NAME -a codex -g
 ```
