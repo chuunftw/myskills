@@ -10,6 +10,10 @@
 | `unslop` | [heydamir/unslop](https://github.com/heydamir/unslop) | [896748a3](https://github.com/heydamir/unslop/tree/896748a3220f50b16070b065941d9abba9e9b4f3/skills/unslop) |
 | `karpathy-guidelines` | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | — |
 | `code-review-and-quality` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | — |
+| `resume-tailor` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | [74ae19e7](https://github.com/paramchoudhary/resumeskills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-tailor) |
+| `resume-ats-optimizer` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | [74ae19e7](https://github.com/paramchoudhary/resumeskills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-ats-optimizer) |
+| `resume-formatter` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | [74ae19e7](https://github.com/paramchoudhary/resumeskills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-formatter) |
+| `cover-letter-generator` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | [74ae19e7](https://github.com/paramchoudhary/resumeskills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/cover-letter-generator) |
 
 ## Install
 
@@ -24,4 +28,8 @@ npx skills add K-Dense-AI/scientific-agent-skills --skill literature-review -a c
 npx skills add heydamir/unslop --skill unslop -a codex -g
 npx skills add multica-ai/andrej-karpathy-skills --skill karpathy-guidelines -a codex -g
 npx skills add addyosmani/agent-skills --skill code-review-and-quality -a codex -g
+npx skills add paramchoudhary/resumeskills --skill resume-tailor -a codex -g
+npx skills add paramchoudhary/resumeskills --skill resume-ats-optimizer -a codex -g
+npx skills add paramchoudhary/resumeskills --skill resume-formatter -a codex -g
+npx skills add paramchoudhary/resumeskills --skill cover-letter-generator -a codex -g
 ```
