@@ -14,6 +14,9 @@
 | `resume-ats-optimizer` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | [74ae19e7](https://github.com/paramchoudhary/resumeskills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-ats-optimizer) |
 | `resume-formatter` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | [74ae19e7](https://github.com/paramchoudhary/resumeskills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-formatter) |
 | `cover-letter-generator` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | [74ae19e7](https://github.com/paramchoudhary/resumeskills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/cover-letter-generator) |
+| Pstack | [backnotprop/pstack](https://github.com/backnotprop/pstack) | [8dc8b6a4](https://github.com/backnotprop/pstack/tree/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills) |
+| Ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [c0184881](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills) |
+| `thermo-nuclear-code-quality-review` | [cursor/plugins](https://github.com/cursor/plugins) | [0e62c982](https://github.com/cursor/plugins/tree/0e62c9820c8b4a4b755e5fd3d7942635298fdd4d/cursor-team-kit/skills/thermo-nuclear-code-quality-review) |
 
 ## Install
 
@@ -32,4 +35,9 @@ npx skills add paramchoudhary/resumeskills --skill resume-tailor -a codex -g
 npx skills add paramchoudhary/resumeskills --skill resume-ats-optimizer -a codex -g
 npx skills add paramchoudhary/resumeskills --skill resume-formatter -a codex -g
 npx skills add paramchoudhary/resumeskills --skill cover-letter-generator -a codex -g
+npx skills add backnotprop/pstack -a codex -g
+npx skills add DietrichGebert/ponytail --skill '*' -a codex -g
+npx skills add https://github.com/cursor/plugins/tree/main/cursor-team-kit/skills/thermo-nuclear-code-quality-review -a codex -g
 ```
+
+For Pstack, select the skills you want. If you already have `unslop`, deselect it to keep your installed copy.
